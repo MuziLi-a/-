@@ -1,0 +1,29 @@
+# Java / Maven
+backend/target/
+*.class
+*.jar
+!**/wrapper/*.jar
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment files (never commit real secrets)
+.env
+backend/.env
+frontend/.env.local
+
+# Logs
+*.log
+
+# IDE personal settings
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
